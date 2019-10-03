@@ -1,1 +1,8 @@
-Welcome to the programacion-1920 wiki!
+# Conociendo uso de Git
+## Listado de Comandos Principales
+* git clone [dirección del repositorio]
+* git add. [añadir al indice cualquier fichero nuevo]
+* git commit -a -m"mensaje" [introducir mensaje de actividad]
+* git push [enviar la información al GitHub]
+* git status [estado de los archivos del proyecto]
+* git pull [actualizar cambios que están en el servidor]
