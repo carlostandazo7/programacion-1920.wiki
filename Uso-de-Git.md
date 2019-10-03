@@ -1,5 +1,5 @@
 # Conociendo uso de Git
-
+![Imagen de Loja](https://raw.githubusercontent.com/carlostandazo7/programacion-1920/master/descarga.jpg)
 ## Listado de Comandos Principales
 * git clone [dirección del repositorio]
 * git add. [añadir al indice cualquier fichero nuevo]
