@@ -18,3 +18,10 @@ El paradigma orientada a objetos (OO) se refiere a un estilo de programación, �
 1. **Clase:** Es el tipo de dato que mantiene sus propiedades y de igual forma una determinada funcionalidad.
 2. **Objeto:** Es la interacción de un objeto con una entidad de una determinada clase con un determinado valor del conjunto de sus propiedades.
 3. **Herencia:** Es la propiedad que existe para crear nuevas clases a partir de clases ya existentes que podrían llegar a conocerse como clases bases.
+
+(Rodriguez, 2003)
+
+Bibliografía
+
+Rodriguez, J. (2003). Introducción a la programación técnica y práctica. En J. Rodriguez, Introducción a la programación técnica y práctica. España: Club universitario.
+
