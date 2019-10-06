@@ -1,11 +1,13 @@
 # Introducción a la Programación 
 ## Paradigmas de la Programación
+![paradigmas](https://github.com/carlostandazo7/programacion-1920/blob/master/paradigmas.jpg)
+
 Según Rodriguez (2003), expone que un paradigma de programación es una colección de patrones que permite la solución de diversos problemas en cuanto a un programa, realizándolo de manera simple y ordenada moldeando la forma de razonar.
 ### Paradigmas de programación: 
 * **Programación imperativa:**
 La programación imperativa es la forma natural de programar, los datos de este paradigma se referencia utilizando variables y son almacenados directamente en la memoria principal.
 Algunos de los ejemplos que utilizan este paradigma son: Pascal, Ada, Cobol, C, Modula-2 y Fortran.
-* *Programación funcional: **
+* **Programación funcional:**
 La programación funcional es un paradigma de programación declarativo basado en el uso de funciones matemáticas del termino. Un programa es una función que se define por composición mas simple de sus funciones.
 Un ejemplo de lenguaje de este paradigma es: LISP.
 * **Programación lógica:**
