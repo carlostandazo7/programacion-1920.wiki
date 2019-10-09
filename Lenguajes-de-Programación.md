@@ -13,3 +13,25 @@ Python es un lenguaje de programación cuya filosofía hace hincapié en una sin
 
 4. Una vez finalizadas las opciones el programa empezara a instalarse de acuerdo a los términos escogidos y a la ubicación de instalación que se haya señalado.
 <img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/71965551_2418647518458520_8066745087868010496_n.png" width="500">
+
+5. Finalmente se ha instalado en la computadora y se podrá ejecutar el lenguaje de programación libremente.
+<img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/72108548_432478147350957_1659350706320048128_n.png" width="500">
+
+## JAVA
+Java es un lenguaje de programación y una plataforma informática, hay algunas aplicaciones en las que se requiere este lenguaje para su correcto funcionamiento.
+### Pasos para instalar Java.
+1. Para empezar se descarga el programa, una vez descargado se procede a instalar, para empezar aparecerá un recuadro que nos dará la bienvenida al programa.
+<img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/Java%201.PNG" width="500">
+
+2. A continuación se nos dará a escoger la ubicación de la instalación, una vez escogido podemos continuar, también se puede escoger la ubicación predeterminada.
+<img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/Java%202.PNG" width="500">
+
+3. Una vez escogida la ubicación de la instalación se procede a instalar el lenguaje de programación.
+<img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/Java%203.PNG" width="500">
+
+4. Terminado el paso anterior el lenguaje de programación empezara a instalarse, debemos esperar un momento y continuar.
+<img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/Java%204.PNG" width="500">
+
+5. Finalmente la aplicación se ha instalado y se podrá ejecutar de manera libre el lenguaje de programación JAVA.
+<img src="https://github.com/carlostandazo7/programacion-1920/blob/master/imagenes/Java%205.PNG" width="500">
+
