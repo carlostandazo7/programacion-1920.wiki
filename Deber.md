@@ -1,0 +1,1 @@
+Consultar operadores logicos, racionales y aritmeticos en Python, para el jueves.
